@@ -1,4 +1,4 @@
-# Level Editor Guide
+# Level Editor Guide Part I
 # Contents
 
 - [Sectors](#sectors) - Clique para abrir a página de setores.
