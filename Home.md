@@ -3,4 +3,5 @@
 ## Index
 
 - [GamePlay Guide](GamePlay-Guide)
-- [Level Editor Guide](Level-Editor-Guide)
+- [[Level Editor Guide Part I](Level-Editor-Guide-Part-I)
+- [[Level Editor Guide Part II](Level-Editor-Guide-Part-II)
