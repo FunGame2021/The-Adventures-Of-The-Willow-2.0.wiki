@@ -3,3 +3,4 @@
 ## Index
 
 - [GamePlay Guide](GamePlay-Guide)
+- [Level Editor Guide](Level-Editor-Guide)
