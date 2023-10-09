@@ -5,6 +5,19 @@
 
 Aqui você pode adicionar conteúdo relacionado ao guia do editor de níveis.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Sectors
 Conteúdo sobre setores vai aqui...
 
