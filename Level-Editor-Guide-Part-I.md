@@ -10,6 +10,8 @@
 - [Interactive](#interactive)
 - [Decorations Type 1](#decorations-type-1)
 - [Decorations Type 2](#decorations-type-2)
+- [Tiles](#tiles)
+
 
 
 ## Sectors
@@ -40,3 +42,6 @@ Decorations Type 1 are small and light decorations such as stones, flowers, bush
 
 ## Decorations Type 2
 Decorations Type 2, unlike type 1, are large and heavy decorations on trees (for now, there will be more in the future). As said in type 1, why be divided into 2 types, because of the move mode to prevent moving the small ones from moving the large ones or vice versa, this would be annoying when editing.
+
+## Tiles
+The tiles are in another category on the right side, these are categorized by biomes, these are usually floor tiles and decoration tiles.
