@@ -7,6 +7,7 @@
 - [Platforms](#platforms)
 - [Objects](#objects)
 - [Game Objects](#gameObjects)
+- [Interactive](#interactive)
 - [Decorations Type 1](#decorations-type-1)
 - [Decorations Type 2](#decorations-type-2)
 
@@ -30,6 +31,9 @@ The objects are level objects such as powers (stars, coins, magic mushrooms), bo
 
 ## Game Objects
 Game Objects are objects that are important or not at a functional level, such as the player's start, checkpoint, finishline, triggers, particles, water.
+
+## Interactive
+They are interactive decorations like flowers, when the player passes them they perform an animation, such as simulating the wind, among others.
 
 ## Decorations Type 1
 Decorations Type 1 are small and light decorations such as stones, flowers, bushes. Why it is divided into 2 types, because of the move mode to prevent moving the small ones from moving the large ones or vice versa, this would be annoying when editing.
