@@ -3,7 +3,7 @@
 **Terms & Conditions**
 
 These terms and conditions apply to **The Adventures Of The Willow** app (hereby referred to as the "**Application**") for mobile devices. The Application was created by **FunGame** (hereby referred to as the "**Service Provider**") as an **Open Source** service.
-### It mainly relies on admob ads, collection and change of variables and analytics in unity, and transfers of Maps/Levels within the game.
+### It mainly relies on admob ads, collection, change of variables and analytics in unity, download of Maps/Levels within the game.
 
 ***
 
