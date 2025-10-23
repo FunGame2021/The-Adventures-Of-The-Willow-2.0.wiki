@@ -5,5 +5,5 @@
 - [GamePlay Guide](GamePlay-Guide)
 - [Level Editor Guide Part I](Level-Editor-Guide-Part-I)
 - [Level Editor Guide Part II](Level-Editor-Guide-Part-II)
-- [Terms & Conditions] (Terms-&-Conditions)
+- [Terms & Conditions](Terms-&_Conditions)
 - [Privacy Policy] (Privacy-Policy)
